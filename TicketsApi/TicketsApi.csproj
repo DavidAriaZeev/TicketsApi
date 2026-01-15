@@ -13,11 +13,4 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Domain\Services\" />
-    <Folder Include="Infrastructure\Repositories\Mock\" />
-    <Folder Include="Shared\Constants\" />
-    <Folder Include="Shared\Utils\" />
-  </ItemGroup>
-
 </Project>
